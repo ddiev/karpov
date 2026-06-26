@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    padding: 5px;
+    position: sticky;
+    top: 0;
+    background: rgb(255, 255, 255);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgb(3, 1, 1);
+    z-index: 100;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-grow: 1;
+} 
+
+.orderbutton {
+    background-color: rgb(76, 0, 255);
+    border-radius: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 10px 30px;
+    font-size: 20px;
+    font-family: 'Montserrat';
+    white-space: nowrap;
+}
+
+li {
+    font-size: 20px;
+    font-family: 'Montserrat';
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Montserrat';
+    background-color: rgb(158, 158, 51);
+    margin-top: 20px;
+    padding: 40px 20px;
+}
+
+.main-dog {
+    width: 50%;
+    height: auto;
+}
+
+.order {
+    background-color: rgb(97, 83, 20);
+    border-radius: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 7px 27px;
+    font-size: 15px;
+    font-family: 'Montserrat';
+    display: inline-block;
+}
+
+.main-svg1 {
+    width: 5%;
+    align-items: left;
+}
+
+.main-svg2, .main-svg3 {
+    width: 5%;
+    justify-content: center;
+    align-items: center;
+}
+
+.main21 {
+    font-family: 'Montserrat';
+    font-size: 20px;
+    text-align: center;
+    padding: 20px;
+}
+
+.CNN {
+    font-family: 'Montserrat';
+    background-color: rgb(116, 126, 126);
+    border-radius: 20px;
+    padding: 40px 20px;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.maindog {
+    width: 15%;
+    height: auto;
+}
+
+.zapics {
+    font-family: 'Montserrat';
+    font-size: 15px;
+    background-color: rgb(163, 105, 218);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    font-weight: 400;
+    padding: 30px;
+    gap: 40px;
+    margin: 20px 0;
+}
+
+.iii {
+    background-color: rgb(0, 255, 179);
+    border-radius: 30px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 7px 27px;
+    font-size: 15px;
+    font-family: 'Montserrat';
+    display: flex;
+    white-space: nowrap;
+}
+
+.yo {
+    font-family: 'Montserrat';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 20px;
+}
+
+.aaaa {
+    width: 10%;
+    transform: scaleX(-1);
+    height: auto;
+}
+
+.adv {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+.adv div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+@media (max-width: 1024px) {
+    ul {
+        gap: 20px;
+    }
+    .nav-container {
+        gap: 20px;
+    }
+    .orderbutton {
+        padding: 8px 20px;
+        font-size: 16px;
+    }
+    li {
+        font-size: 16px;
+    }
+    .adv {
+        gap: 40px;
+    }
+    .maindog {
+        width: 25%;
+    }
+    .aaaa {
+        width: 20%;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px;
+    }
+    .nav-container {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+    ul {
+        padding: 0;
+        width: 100%;
+        justify-content: space-around;
+        gap: 10px;
+    }
+    .main {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 20px;
+    }
+    .main-dog {
+        width: 80%;
+    }
+    .CNN {
+        flex-direction: column;
+        text-align: center;
+    }
+    .maindog {
+        width: 50%;
+        margin-top: 20px;
+    }
+    .zapics {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .yo {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    .aaaa {
+        width: 40%;
+    }
+    .adv {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
